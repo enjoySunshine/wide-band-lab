@@ -6,6 +6,7 @@ export default defineConfig([
   {ignores: ["dist/"]},
   {files: ["**/*.{js,ts}"], plugins: {js}, extends: ["js/recommended"]},
   {files: ["src/**/*.{js,ts}"], languageOptions: {globals: globals.browser}},
+  {files: ["test/**/*.js", "scripts/**/*.{js,mjs}"], languageOptions: {globals: globals.node}},
   {languageOptions: {ecmaVersion: 2019, sourceType: "module"}},
   {rules: {"no-cond-assign": 0}},
   {files: ["rollup.config.js"], languageOptions: {ecmaVersion: 2026}}

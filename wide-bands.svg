@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1360" viewBox="0 0 1900 1360" role="img" aria-labelledby="wide-bands-title wide-bands-desc" font-family="'Inter', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', 'PingFang SC', Arial, sans-serif">
+  <title id="wide-bands-title">120 × 80 宽横带嵌套切分布局</title>
+  <desc id="wide-bands-desc">上半区权重 8+4 分为高 26.6667 与 13.3333 的两条满宽横带；下半区权重 3+6+3 分为高 10、20、10 的三条满宽横带。</desc>
+  <rect width="1900" height="1360" fill="#f8fafc"/>
+
+  <g id="heading">
+    <text x="950" y="62" font-size="38" text-anchor="middle" font-weight="800" fill="#0f172a">宽横带布局：七条水平块的精确坐标</text>
+    <text x="950" y="102" font-size="20" text-anchor="middle" font-weight="500" fill="#475569">整幅 120.0000 × 80.0000，面积 9600.0000；横带满宽时，高度比例等于权重与面积比例</text>
+  </g>
+
+  <g id="y-coordinate-axis"><line x1="208" y1="235" x2="208" y2="1035" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="200" y1="235" x2="208" y2="235" stroke="#94a3b8" stroke-width="2"/>
+  <text x="192" y="235" font-size="18" text-anchor="end" dominant-baseline="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">0.0000</text>
+  <line x1="200" y1="335" x2="208" y2="335" stroke="#94a3b8" stroke-width="2"/>
+  <text x="192" y="335" font-size="18" text-anchor="end" dominant-baseline="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">10.0000</text>
+  <line x1="200" y1="435" x2="208" y2="435" stroke="#94a3b8" stroke-width="2"/>
+  <text x="192" y="435" font-size="18" text-anchor="end" dominant-baseline="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">20.0000</text>
+  <line x1="200" y1="535" x2="208" y2="535" stroke="#94a3b8" stroke-width="2"/>
+  <text x="192" y="535" font-size="18" text-anchor="end" dominant-baseline="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">30.0000</text>
+  <line x1="200" y1="635" x2="208" y2="635" stroke="#94a3b8" stroke-width="2"/>
+  <text x="192" y="635" font-size="18" text-anchor="end" dominant-baseline="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">40.0000</text>
+  <line x1="200" y1="735" x2="208" y2="735" stroke="#94a3b8" stroke-width="2"/>
+  <text x="192" y="735" font-size="18" text-anchor="end" dominant-baseline="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">50.0000</text>
+  <line x1="200" y1="835" x2="208" y2="835" stroke="#94a3b8" stroke-width="2"/>
+  <text x="192" y="835" font-size="18" text-anchor="end" dominant-baseline="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">60.0000</text>
+  <line x1="200" y1="935" x2="208" y2="935" stroke="#94a3b8" stroke-width="2"/>
+  <text x="192" y="935" font-size="18" text-anchor="end" dominant-baseline="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">70.0000</text>
+  <line x1="200" y1="1035" x2="208" y2="1035" stroke="#94a3b8" stroke-width="2"/>
+  <text x="192" y="1035" font-size="18" text-anchor="end" dominant-baseline="middle" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">80.0000</text></g>
+  <g id="exact-coordinate-plot" transform="translate(230 235) scale(10)"><rect x="0" y="0" width="120" height="80" fill="#ffffff"/>
+  <rect x="0.0000" y="0.0000" width="120.0000" height="26.6667" fill="#bfdbfe" stroke="#ffffff" stroke-width="0.34"/>
+  <rect x="0.0000" y="26.6667" width="120.0000" height="13.3333" fill="#dbeafe" stroke="#ffffff" stroke-width="0.34"/>
+  <rect x="0.0000" y="40.0000" width="120.0000" height="10.0000" fill="#a7f3d0" stroke="#ffffff" stroke-width="0.34"/>
+  <rect x="0.0000" y="50.0000" width="120.0000" height="20.0000" fill="#6ee7b7" stroke="#ffffff" stroke-width="0.34"/>
+  <rect x="0.0000" y="70.0000" width="120.0000" height="10.0000" fill="#a7f3d0" stroke="#ffffff" stroke-width="0.34"/>
+  <rect x="0.0000" y="0.0000" width="120.0000" height="40.0000" fill="none" stroke="#1d4ed8" stroke-width="0.48" stroke-linejoin="miter"/>
+  <rect x="0.0000" y="40.0000" width="120.0000" height="40.0000" fill="none" stroke="#047857" stroke-width="0.48" stroke-linejoin="miter"/>
+  <text x="60" y="7.1" font-size="3.25" text-anchor="middle" font-weight="700" fill="#0f172a">上半第一条 · 权重 8</text>
+  <text x="60" y="11.7" font-size="2.55" text-anchor="middle" font-weight="700" fill="#0f172a">宽 120.0000</text>
+  <text x="60" y="15.9" font-size="2.55" text-anchor="middle" font-weight="600" fill="#0f172a">高 26.6667</text>
+  <text x="60" y="20.3" font-size="2.15" text-anchor="middle" font-weight="400" fill="#0f172a">面积 3200.0000 · 占比 0.3333</text>
+  <text x="60" y="30.2" font-size="2.75" text-anchor="middle" font-weight="700" fill="#0f172a">上半第二条 · 权重 4</text>
+  <text x="60" y="33.5" font-size="2.25" text-anchor="middle" font-weight="700" fill="#0f172a">宽 120.0000</text>
+  <text x="60" y="36.8" font-size="2.05" text-anchor="middle" font-weight="500" fill="#0f172a">高 13.3333 · 面积 1600.0000</text>
+  <text x="60" y="42.5" font-size="2.25" text-anchor="middle" font-weight="700" fill="#052e22">下半第一条 · 权重 3</text>
+  <text x="60" y="45.3" font-size="1.95" text-anchor="middle" font-weight="700" fill="#052e22">宽 120.0000 · 高 10.0000</text>
+  <text x="60" y="48" font-size="1.75" text-anchor="middle" font-weight="500" fill="#052e22">面积 1200.0000 · 占比 0.1250</text>
+  <text x="60" y="53.8" font-size="2.9" text-anchor="middle" font-weight="700" fill="#052e22">下半中间条 · 权重 6</text>
+  <text x="60" y="57.6" font-size="2.35" text-anchor="middle" font-weight="700" fill="#052e22">宽 120.0000</text>
+  <text x="60" y="61.2" font-size="2.35" text-anchor="middle" font-weight="600" fill="#052e22">高 20.0000</text>
+  <text x="60" y="65" font-size="2.05" text-anchor="middle" font-weight="500" fill="#052e22">面积 2400.0000 · 占比 0.2500</text>
+  <text x="60" y="72.5" font-size="2.25" text-anchor="middle" font-weight="700" fill="#052e22">下半第三条 · 权重 3</text>
+  <text x="60" y="75.3" font-size="1.95" text-anchor="middle" font-weight="700" fill="#052e22">宽 120.0000 · 高 10.0000</text>
+  <text x="60" y="78" font-size="1.75" text-anchor="middle" font-weight="500" fill="#052e22">面积 1200.0000 · 占比 0.1250</text></g>
+
+  
+  <g id="annotation-upper">
+    <path d="M 230 205 H 1430 M 230 198 V 212 M 1430 198 V 212" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="square"/>
+    <text x="830" y="145" font-size="26" text-anchor="middle" font-weight="800" fill="#1d4ed8">上半区（权重 8 + 4 = 12）</text>
+    <text x="830" y="176" font-size="20" text-anchor="middle" font-weight="500" fill="#334155">x 0.0000–120.0000；y 0.0000–40.0000；宽 120.0000，高 40.0000，面积 4800.0000</text>
+  </g>
+  
+  <g id="annotation-lower">
+    <path d="M 230 1065 H 1430 M 230 1058 V 1072 M 1430 1058 V 1072" fill="none" stroke="#047857" stroke-width="3" stroke-linecap="square"/>
+    <text x="830" y="1102" font-size="26" text-anchor="middle" font-weight="800" fill="#047857">下半区（权重 3 + 6 + 3 = 12）</text>
+    <text x="830" y="1134" font-size="20" text-anchor="middle" font-weight="500" fill="#334155">x 0.0000–120.0000；y 40.0000–80.0000；宽 120.0000，高 40.0000，面积 4800.0000</text>
+  </g>
+
+  
+  <g id="dimension-cards">
+    <text x="1480" y="112" font-size="28" font-weight="800" fill="#0f172a">七块尺寸清单</text>
+    <text x="1480" y="142" font-size="18" fill="#64748b">上半、下半与五条横带；每块宽度均为 120.0000</text>
+    
+    <g id="card-upper">
+      <rect x="1480" y="172" width="380" height="140" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="1500" y="194" width="22" height="22" rx="6" fill="#1d4ed8"/>
+      <text x="1534" y="211" font-size="22" font-weight="800" fill="#0f172a">上半区 · 容器块</text>
+      <text x="1500" y="238" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">x: 0.0000 → 120.0000</text>
+      <text x="1500" y="262" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">y: 0.0000 → 40.0000</text>
+      <text x="1500" y="286" font-size="17" font-weight="700" fill="#0f172a">宽 120.0000　高 40.0000</text>
+      <text x="1500" y="308" font-size="15" font-weight="600" fill="#475569">权重 12　面积 4800.0000</text>
+    </g>
+
+    <g id="card-upper-1">
+      <rect x="1480" y="322" width="380" height="140" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="1500" y="344" width="22" height="22" rx="6" fill="#60a5fa"/>
+      <text x="1534" y="361" font-size="22" font-weight="800" fill="#0f172a">上半第一条</text>
+      <text x="1500" y="388" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">x: 0.0000 → 120.0000</text>
+      <text x="1500" y="412" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">y: 0.0000 → 26.6667</text>
+      <text x="1500" y="436" font-size="17" font-weight="700" fill="#0f172a">宽 120.0000　高 26.6667</text>
+      <text x="1500" y="458" font-size="15" font-weight="600" fill="#475569">权重 8　面积 3200.0000</text>
+    </g>
+
+    <g id="card-upper-2">
+      <rect x="1480" y="472" width="380" height="140" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="1500" y="494" width="22" height="22" rx="6" fill="#93c5fd"/>
+      <text x="1534" y="511" font-size="22" font-weight="800" fill="#0f172a">上半第二条</text>
+      <text x="1500" y="538" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">x: 0.0000 → 120.0000</text>
+      <text x="1500" y="562" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">y: 26.6667 → 40.0000</text>
+      <text x="1500" y="586" font-size="17" font-weight="700" fill="#0f172a">宽 120.0000　高 13.3333</text>
+      <text x="1500" y="608" font-size="15" font-weight="600" fill="#475569">权重 4　面积 1600.0000</text>
+    </g>
+
+    <g id="card-lower">
+      <rect x="1480" y="622" width="380" height="140" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="1500" y="644" width="22" height="22" rx="6" fill="#047857"/>
+      <text x="1534" y="661" font-size="22" font-weight="800" fill="#0f172a">下半区 · 容器块</text>
+      <text x="1500" y="688" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">x: 0.0000 → 120.0000</text>
+      <text x="1500" y="712" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">y: 40.0000 → 80.0000</text>
+      <text x="1500" y="736" font-size="17" font-weight="700" fill="#0f172a">宽 120.0000　高 40.0000</text>
+      <text x="1500" y="758" font-size="15" font-weight="600" fill="#475569">权重 12　面积 4800.0000</text>
+    </g>
+
+    <g id="card-lower-1">
+      <rect x="1480" y="772" width="380" height="140" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="1500" y="794" width="22" height="22" rx="6" fill="#6ee7b7"/>
+      <text x="1534" y="811" font-size="22" font-weight="800" fill="#0f172a">下半第一条</text>
+      <text x="1500" y="838" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">x: 0.0000 → 120.0000</text>
+      <text x="1500" y="862" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">y: 40.0000 → 50.0000</text>
+      <text x="1500" y="886" font-size="17" font-weight="700" fill="#0f172a">宽 120.0000　高 10.0000</text>
+      <text x="1500" y="908" font-size="15" font-weight="600" fill="#475569">权重 3　面积 1200.0000</text>
+    </g>
+
+    <g id="card-lower-2">
+      <rect x="1480" y="922" width="380" height="140" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="1500" y="944" width="22" height="22" rx="6" fill="#34d399"/>
+      <text x="1534" y="961" font-size="22" font-weight="800" fill="#0f172a">下半中间条</text>
+      <text x="1500" y="988" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">x: 0.0000 → 120.0000</text>
+      <text x="1500" y="1012" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">y: 50.0000 → 70.0000</text>
+      <text x="1500" y="1036" font-size="17" font-weight="700" fill="#0f172a">宽 120.0000　高 20.0000</text>
+      <text x="1500" y="1058" font-size="15" font-weight="600" fill="#475569">权重 6　面积 2400.0000</text>
+    </g>
+
+    <g id="card-lower-3">
+      <rect x="1480" y="1072" width="380" height="140" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="1500" y="1094" width="22" height="22" rx="6" fill="#6ee7b7"/>
+      <text x="1534" y="1111" font-size="22" font-weight="800" fill="#0f172a">下半第三条</text>
+      <text x="1500" y="1138" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">x: 0.0000 → 120.0000</text>
+      <text x="1500" y="1162" font-size="15" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">y: 70.0000 → 80.0000</text>
+      <text x="1500" y="1186" font-size="17" font-weight="700" fill="#0f172a">宽 120.0000　高 10.0000</text>
+      <text x="1500" y="1208" font-size="15" font-weight="600" fill="#475569">权重 3　面积 1200.0000</text>
+    </g>
+  </g>
+
+  <g id="verification">
+    <rect x="80" y="1240" width="1740" height="92" rx="18" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="112" y="1278" font-size="21" font-weight="700" fill="#0f172a">面积核对：3200.0000 + 1600.0000 + 1200.0000 + 2400.0000 + 1200.0000 = 9600.0000 = 120.0000 × 80.0000</text>
+    <text x="112" y="1314" font-size="21" font-weight="500" fill="#334155">比例核对：高 = 80.0000 × 权重 / 24；上半两条厚度为 2 : 1，下半三条厚度为 1 : 2 : 1，两半各占整幅一半</text>
+  </g>
+</svg>

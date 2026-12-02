@@ -40,6 +40,7 @@
   "scripts": {
     "test": "vitest run",
     "lint": "eslint",
+    "render:wide-bands": "node scripts/render-wide-bands.mjs",
     "prepublishOnly": "rm -rf dist && rollup -c"
   },
   "engines": {
